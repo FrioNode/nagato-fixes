@@ -22,6 +22,7 @@ repeated.
 | `libvirt-default-network-down.md` | 2026-11-27 — VM wouldn't start; system dnsmasq hogged port 53, libvirt network down |
 | `any-phone-adb-and-mtp.md` | 2026-12-11 — any customer phone works for ADB + file transfer; one generic udev rule, no per-vendor rules |
 | `factory-reset-phone-lock-pin.md` | 2026-12-11 — fresh factory-reset itel refused a lock PIN; mark setup complete first, then set-pin |
+| `usb-eject-fake-error.md` | 2026-12-16 — Thunar "Failed to eject" on USB sticks is fake (unmount already done); `safe-eject` helper syncs, unmounts, powers off |
 
 ## Historical — old Windows install on nagato-1
 
